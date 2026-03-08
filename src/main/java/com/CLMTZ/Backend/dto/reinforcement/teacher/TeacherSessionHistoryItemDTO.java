@@ -17,4 +17,8 @@ public class TeacherSessionHistoryItemDTO {
     private String statusName;
     private String sessionType;
     private Integer studentCount;
+    private Integer totalParticipants;
+    private Integer attendedCount;
+    private Double attendancePercentage;
+    private Integer resourceCount;
 }
