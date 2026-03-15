@@ -17,8 +17,9 @@ public class AccessAuditResponseDTO {
     private String ausuario;
     private String adireccionip;
     private String anavegador;
+    private LocalDateTime afechaacceso;
+    private LocalDateTime afechacierre;
+    private String aaccion;
     private String aso;
     private String asesion;
-    private LocalDateTime afechaacceso;
-    private String aaccion;
 }
